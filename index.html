@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кофейня «Зерно и Пар» — кофе на свежей обжарке у метро | Демо</title>
+<meta name="description" content="Кофейня «Зерно и Пар»: кофе своей обжарки, завтраки до 14:00, десерты без сахара. Закажите кофе на вынос или банкет для компании — ответим за 15 минут.">
+<link rel="canonical" href="https://llimbol.github.io/zerno-i-par-demo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Кофейня «Зерно и Пар»">
+<meta property="og:description" content="Кофе своей обжарки, завтраки до 14:00, кофе-брейки для офисов.">
+<meta name="theme-color" content="#2b1d14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232b1d14'/%3E%3Cpath d='M16 7c-4 3-4 15 0 18M16 7c4 3 4 15 0 18' stroke='%23e9b872' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#faf6f0;--ink:#2b1d14;--muted:#6f5d50;--acc:#a85f1c;--acc2:#e9b872;--card:#fff;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:rgba(250,246,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid #eadfd2}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:800;font-size:20px;text-decoration:none}
+.nav ul{display:flex;gap:26px;list-style:none}
+.nav ul a{text-decoration:none;color:var(--muted)}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:14px 26px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:#8f4f14;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.hero{background:radial-gradient(1200px 500px at 80% 0%,#4a3020 0%,#2b1d14 60%);color:#f6ede2;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:80px;padding-bottom:90px}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.02em}
+.hero h1 span{color:var(--acc2)}
+.hero p{margin:20px 0 30px;color:#d9c8b6;font-size:19px;max-width:520px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn.ghost{color:#f6ede2;border-color:#f6ede2}
+.badges{display:flex;gap:26px;margin-top:38px;color:#d9c8b6;font-size:15px}
+.badges b{display:block;color:#fff;font-size:26px}
+.cup{width:100%;max-width:420px;margin:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+section{padding:80px 0}
+h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.01em;margin-bottom:14px}
+.lead-txt{color:var(--muted);max-width:620px;margin-bottom:40px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border-radius:var(--r);padding:28px;box-shadow:0 6px 24px rgba(43,29,20,.07)}
+.card .ic{width:52px;height:52px;border-radius:14px;background:#fbe9d3;display:grid;place-items:center;font-size:26px;margin-bottom:16px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:var(--muted)}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:14px 50px}
+.item{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #d8c7b5;padding:12px 0}
+.item small{display:block;color:var(--muted)}
+.item b{white-space:nowrap}
+.reviews .card{font-style:italic}
+.reviews .who{font-style:normal;font-weight:700;margin-top:14px;color:var(--ink)}
+.stars{color:#a85f1c;letter-spacing:2px;font-style:normal}
+.form-sec{background:#2b1d14;color:#f6ede2}
+.form-sec .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.form-sec .lead-txt{color:#d9c8b6}
+form{background:#fff;color:var(--ink);border-radius:var(--r);padding:30px;display:grid;gap:14px}
+label{font-size:14px;font-weight:600;color:var(--muted)}
+input,select,textarea{width:100%;font:inherit;padding:13px 14px;border:1.5px solid #e0d3c4;border-radius:12px;background:#fffdfa}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px #f3d9bd}
+.agree{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:flex-start}
+.agree input{width:auto;margin-top:4px}
+.ok{display:none;background:#e9f6ea;color:#1f5d2a;border-radius:12px;padding:14px;font-weight:600}
+.err{color:#b3261e;font-size:13px;min-height:1em}
+.contacts{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:stretch}
+.map{border-radius:var(--r);min-height:260px;background:
+ linear-gradient(90deg,transparent 48%,#e3d6c7 48% 52%,transparent 52%),
+ linear-gradient(0deg,transparent 30%,#e3d6c7 30% 34%,transparent 34%),
+ linear-gradient(35deg,transparent 60%,#eadfd2 60% 63%,transparent 63%),#f2ebe2;position:relative}
+.map:after{content:"☕";position:absolute;left:50%;top:66%;transform:translate(-50%,-100%);font-size:34px;background:var(--acc);border-radius:50% 50% 50% 0;width:56px;height:56px;display:grid;place-items:center;rotate:-45deg}
+footer{padding:30px 0;color:var(--muted);font-size:14px;border-top:1px solid #eadfd2}
+.burger{display:none;background:none;border:0;font-size:28px;cursor:pointer}
+@media (max-width:860px){
+ .nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:20px;gap:16px;border-bottom:1px solid #eadfd2}
+ .nav ul.open{display:flex}
+ .burger{display:block}
+ .nav .btn{display:none}
+ .hero .wrap,.form-sec .wrap,.contacts{grid-template-columns:1fr}
+ .hero .wrap{padding-top:44px;padding-bottom:56px;gap:20px}
+ .cup{max-width:250px;order:-1}
+ .grid3,.menu{grid-template-columns:1fr}
+ section{padding:56px 0}
+ .badges{gap:18px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top" aria-label="Зерно и Пар — на главную">
+   <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#2b1d14"/><path d="M16 7c-4 3-4 15 0 18M16 7c4 3 4 15 0 18" stroke="#e9b872" stroke-width="2" fill="none"/></svg>
+   Зерно и Пар
+  </a>
+  <nav aria-label="Основное меню"><ul id="menu">
+   <li><a href="#why">Почему мы</a></li><li><a href="#menu-sec">Меню</a></li>
+   <li><a href="#reviews">Отзывы</a></li><li><a href="#contacts">Контакты</a></li>
+  </ul></nav>
+  <a class="btn" href="#order">Оставить заявку</a>
+  <button class="burger" aria-label="Открыть меню" aria-expanded="false" onclick="const m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))">☰</button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Кофе <span>своей обжарки</span> в двух минутах от метро</h1>
+   <p>Обжариваем зерно каждую неделю, готовим завтраки до 14:00 и привозим кофе-брейки в офисы. Оставьте заявку — перезвоним за 15 минут.</p>
+   <div class="cta"><a class="btn" href="#order">Заказать кофе-брейк</a><a class="btn ghost" href="#menu-sec">Смотреть меню</a></div>
+   <div class="badges"><div><b>4,9★</b>на картах</div><div><b>7 лет</b>варим кофе</div><div><b>12 сортов</b>в обжарке</div></div>
+  </div>
+  <svg class="cup" viewBox="0 0 300 300" role="img" aria-label="Чашка капучино с латте-артом">
+   <ellipse cx="150" cy="250" rx="120" ry="22" fill="#1b120c"/>
+   <path d="M60 120h170l-16 110a30 30 0 0 1-30 25H106a30 30 0 0 1-30-25z" fill="#f6ede2"/>
+   <path d="M228 140c40 0 40 60 0 60" stroke="#f6ede2" stroke-width="14" fill="none"/>
+   <ellipse cx="145" cy="120" rx="85" ry="20" fill="#7a4a26"/>
+   <path d="M145 106c-14 6-14 20 0 26 14-6 14-20 0-26zM120 118c8 4 16 4 25 0M170 118c-8 4-16 4-25 0" stroke="#f3dcc0" stroke-width="5" fill="none" stroke-linecap="round"/>
+   <path d="M120 80c-10-15 10-25 0-40M150 75c-10-15 10-25 0-40M180 80c-10-15 10-25 0-40" stroke="#c9b6a2" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6"/>
+  </svg>
+ </div>
+</section>
+
+<section id="why">
+ <div class="wrap">
+  <h2>Почему к нам возвращаются</h2>
+  <p class="lead-txt">Три вещи, за которые нас отмечают в отзывах чаще всего.</p>
+  <div class="grid3">
+   <article class="card"><div class="ic">🔥</div><h3>Свежая обжарка</h3><p>Зерно не старше 14 дней. Можно купить пачку домой и смолоть под вашу кофеварку.</p></article>
+   <article class="card"><div class="ic">🥐</div><h3>Завтраки до 14:00</h3><p>Сырники, гранола, круассаны из своей пекарни. Есть вариант без глютена и без сахара.</p></article>
+   <article class="card"><div class="ic">🚚</div><h3>Кофе-брейки для офиса</h3><p>От 10 человек: бариста, кофемашина и выпечка приезжают к вам. Счёт для юрлиц.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="menu-sec" style="background:#f3ebe1">
+ <div class="wrap">
+  <h2>Популярное в меню</h2>
+  <p class="lead-txt">Полное меню — в кофейне и в нашем Telegram-боте.</p>
+  <div class="menu">
+   <div class="item"><div>Капучино<small>250 / 350 мл, молоко на выбор</small></div><b>230 ₽</b></div>
+   <div class="item"><div>Флэт уайт<small>двойной ристретто</small></div><b>260 ₽</b></div>
+   <div class="item"><div>Фильтр-кофе дня<small>воронка или аэропресс</small></div><b>200 ₽</b></div>
+   <div class="item"><div>Раф «Солёная карамель»<small>фирменный</small></div><b>310 ₽</b></div>
+   <div class="item"><div>Сырники со сметаной<small>до 14:00</small></div><b>340 ₽</b></div>
+   <div class="item"><div>Круассан с миндалём<small>своя пекарня</small></div><b>220 ₽</b></div>
+  </div>
+ </div>
+</section>
+
+<section id="reviews" class="reviews">
+ <div class="wrap">
+  <h2>Отзывы гостей</h2>
+  <p class="lead-txt">Демо-отзывы для макета — у реального клиента сюда подставляются отзывы с карт.</p>
+  <div class="grid3">
+   <blockquote class="card"><span class="stars">★★★★★</span><p>Лучший флэт уайт в районе, а сырники — как у бабушки.</p><p class="who">Анна, гость</p></blockquote>
+   <blockquote class="card"><span class="stars">★★★★★</span><p>Заказывали кофе-брейк на 40 человек — привезли вовремя, всё было горячим.</p><p class="who">Игорь, офис-менеджер</p></blockquote>
+   <blockquote class="card"><span class="stars">★★★★☆</span><p>Утром бывает очередь, но бариста работают быстро. Зерно домой беру только тут.</p><p class="who">Мария, гость</p></blockquote>
+  </div>
+ </div>
+</section>
+
+<section id="order" class="form-sec">
+ <div class="wrap">
+  <div>
+   <h2>Заявка на кофе-брейк или банкет</h2>
+   <p class="lead-txt">Попробуйте заполнить форму вымышленными данными.</p>
+   <p>Демонстрационная форма. Введённые данные остаются на странице.</p>
+  </div>
+  <form id="lead" method="dialog" novalidate>
+   <div><label for="f-name">Имя</label><input id="f-name" name="name" autocomplete="off" required maxlength="60" placeholder="Как к вам обращаться"></div>
+   <div><label for="f-phone">Телефон или Telegram</label><input id="f-phone" name="contact" autocomplete="off" required maxlength="40" placeholder="@demo_guest"></div>
+   <div><label for="f-type">Что нужно</label><select id="f-type" name="type"><option>Кофе-брейк в офис</option><option>Банкет в кофейне</option><option>Зерно оптом</option><option>Другое</option></select></div>
+   <div><label for="f-msg">Комментарий</label><textarea id="f-msg" name="comment" rows="3" maxlength="500" placeholder="Дата, количество гостей, пожелания"></textarea></div>
+   
+   <div class="err" id="f-err" role="alert"></div>
+   <button class="btn" id="f-preview" type="button">Проверить демо-заявку</button>
+   <div class="ok" id="f-ok" role="status">Демо-заявка заполнена. Данные никуда не отправлены.</div>
+  </form>
+ </div>
+</section>
+
+<section id="contacts">
+ <div class="wrap contacts">
+  <div>
+   <h2>Как нас найти</h2>
+   <p class="lead-txt" style="margin-bottom:16px">ул. Примерная, 12 — 2 минуты от метро «Демонстрационная».</p>
+   <p><b>Будни:</b> 8:00–22:00<br><b>Выходные:</b> 9:00–23:00</p>
+   <p style="margin-top:14px"><b>Демо-бот:</b> <a href="https://t.me/zerno_i_par_demo_bot">@zerno_i_par_demo_bot</a></p>
+  </div>
+  <div class="map" role="img" aria-label="Схема проезда (заглушка вместо карты)"></div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 «Зерно и Пар». Демо-сайт: компания, адрес и отзывы вымышлены.</div></footer>
+
+<script>
+const form = document.getElementById('lead');
+form.addEventListener('submit', event => event.preventDefault());
+document.getElementById('f-preview').addEventListener('click', () => {
+  const complete = form.reportValidity();
+  document.getElementById('f-ok').style.display = complete ? 'block' : 'none';
+});
+</script>
+</body>
+</html>
